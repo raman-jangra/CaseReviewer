@@ -1,0 +1,123 @@
+{
+  "catalog_version": "1.0",
+  "case_data": [
+    {
+      "field_id": "patient_initials",
+      "status": "extracted",
+      "value": "MK",
+      "confidence": "high",
+      "provenance": "The patient is identified as Mrs M.K."
+    },
+    {
+      "field_id": "patient_age_years",
+      "status": "extracted",
+      "value": 54,
+      "confidence": "high",
+      "provenance": "The report describes the patient as a 54-year-old woman."
+    },
+    {
+      "field_id": "patient_sex",
+      "status": "extracted",
+      "value": "female",
+      "confidence": "high",
+      "provenance": "The report describes the patient as a woman."
+    },
+    {
+      "field_id": "suspect_drug_name",
+      "status": "extracted",
+      "value": "amoxicillin",
+      "confidence": "high",
+      "provenance": "The reporter explicitly identifies amoxicillin as the suspected drug."
+    },
+    {
+      "field_id": "suspect_drug_dose_value",
+      "status": "extracted",
+      "value": 500,
+      "confidence": "high",
+      "provenance": "The patient was prescribed amoxicillin 500 mg capsules, one capsule per administration."
+    },
+    {
+      "field_id": "suspect_drug_dose_unit",
+      "status": "extracted",
+      "value": "mg",
+      "confidence": "high",
+      "provenance": "The prescribed single-administration dose is stated as 500 mg."
+    },
+    {
+      "field_id": "suspect_drug_route",
+      "status": "extracted",
+      "value": "oral",
+      "confidence": "high",
+      "provenance": "The report explicitly states that the capsules were taken orally."
+    },
+    {
+      "field_id": "suspect_drug_start_date",
+      "status": "extracted",
+      "value": "2026-03-02",
+      "confidence": "high",
+      "provenance": "The patient took the first dose on 2 March 2026."
+    },
+    {
+      "field_id": "event_terms",
+      "status": "extracted",
+      "value": [
+        "maculopapular rash",
+        "lip swelling",
+        "periorbital swelling"
+      ],
+      "confidence": "high",
+      "provenance": "The report describes a widespread pruritic maculopapular rash, swelling of the lips and swelling of the periorbital area."
+    },
+    {
+      "field_id": "event_onset_date",
+      "status": "extracted",
+      "value": "2026-03-04",
+      "confidence": "high",
+      "provenance": "The report explicitly states that the reaction developed on 4 March 2026."
+    },
+    {
+      "field_id": "event_outcome",
+      "status": "extracted",
+      "value": "recovered",
+      "confidence": "high",
+      "provenance": "The rash and facial swelling resolved completely by 7 March 2026."
+    },
+    {
+      "field_id": "seriousness_criteria",
+      "status": "extracted",
+      "value": [
+        "hospitalization"
+      ],
+      "confidence": "high",
+      "provenance": "The patient was admitted to hospital for observation following the suspected adverse reaction."
+    },
+    {
+      "field_id": "reporter_type",
+      "status": "extracted",
+      "value": "physician",
+      "confidence": "high",
+      "provenance": "The report was written and signed by Dr Helen Carrow, Consultant Dermatologist."
+    },
+    {
+      "field_id": "report_date",
+      "status": "extracted",
+      "value": "2026-03-10",
+      "confidence": "high",
+      "provenance": "The report is dated 10 March 2026."
+    },
+    {
+      "field_id": "country",
+      "status": "extracted",
+      "value": "GB",
+      "confidence": "high",
+      "provenance": "The reporting institution is located in Leeds, United Kingdom."
+    },
+    {
+      "field_id": "concomitant_drugs",
+      "status": "extracted",
+      "value": [],
+      "confidence": "high",
+      "provenance": "The report explicitly states that the patient was not taking any other medication at the time of the reaction."
+    }
+  ]
+}

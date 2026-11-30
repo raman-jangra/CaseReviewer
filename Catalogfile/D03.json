@@ -1,0 +1,122 @@
+{
+  "catalog_version": "1.0",
+  "case_data": [
+    {
+      "field_id": "patient_initials",
+      "status": "unknown",
+      "note": "Patient initials are explicitly withheld at the patient's request."
+    },
+    {
+      "field_id": "patient_age_years",
+      "status": "extracted",
+      "value": 45,
+      "confidence": "high",
+      "provenance": "The report explicitly states that the patient is 45 years old."
+    },
+    {
+      "field_id": "patient_sex",
+      "status": "extracted",
+      "value": "male",
+      "confidence": "high",
+      "provenance": "The report explicitly identifies the patient's sex as male."
+    },
+    {
+      "field_id": "suspect_drug_name",
+      "status": "extracted",
+      "value": "ibuprofen",
+      "confidence": "high",
+      "provenance": "The reporter explicitly identifies ibuprofen as the suspected medicine and assesses the reaction as probably related to it."
+    },
+    {
+      "field_id": "suspect_drug_dose_value",
+      "status": "extracted",
+      "value": 400,
+      "confidence": "high",
+      "provenance": "The patient was prescribed one ibuprofen 400 mg tablet per administration, three times daily."
+    },
+    {
+      "field_id": "suspect_drug_dose_unit",
+      "status": "extracted",
+      "value": "mg",
+      "confidence": "high",
+      "provenance": "The prescribed single-administration dose is explicitly stated as 400 mg."
+    },
+    {
+      "field_id": "suspect_drug_route",
+      "status": "extracted",
+      "value": "oral",
+      "confidence": "high",
+      "provenance": "The report states that the tablets were taken by mouth."
+    },
+    {
+      "field_id": "suspect_drug_start_date",
+      "status": "extracted",
+      "value": "2026-04-03",
+      "confidence": "high",
+      "provenance": "The treatment start date is explicitly stated as 03/04/2026 (3 April 2026)."
+    },
+    {
+      "field_id": "event_terms",
+      "status": "extracted",
+      "value": [
+        "upper gastrointestinal haemorrhage",
+        "duodenal ulcer",
+        "melaena",
+        "presyncope"
+      ],
+      "confidence": "high",
+      "provenance": "The patient passed black tarry stools, felt faint, and was diagnosed with an upper gastrointestinal bleed from a duodenal ulcer confirmed by endoscopy."
+    },
+    {
+      "field_id": "event_onset_date",
+      "status": "extracted",
+      "value": "2026-04-28",
+      "confidence": "high",
+      "provenance": "The report explicitly states that the patient passed black tarry stools and felt faint on 28 April 2026."
+    },
+    {
+      "field_id": "event_outcome",
+      "status": "extracted",
+      "value": "recovered",
+      "confidence": "high",
+      "provenance": "The report explicitly states that the patient recovered and was well at the practice review on 13 May 2026."
+    },
+    {
+      "field_id": "seriousness_criteria",
+      "status": "extracted",
+      "value": [
+        "hospitalization"
+      ],
+      "confidence": "high",
+      "provenance": "The patient was admitted to hospital for three nights following the gastrointestinal bleed and received two units of blood."
+    },
+    {
+      "field_id": "reporter_type",
+      "status": "extracted",
+      "value": "other_hcp",
+      "confidence": "high",
+      "provenance": "The reporter is Sarah Ellison, an Advanced Nurse Practitioner (independent prescriber). Under the catalog, this qualification is classified as other health professional."
+    },
+    {
+      "field_id": "report_date",
+      "status": "extracted",
+      "value": "2026-05-15",
+      "confidence": "high",
+      "provenance": "The report completion date is explicitly stated as 15 May 2026."
+    },
+    {
+      "field_id": "country",
+      "status": "extracted",
+      "value": "GB",
+      "confidence": "high",
+      "provenance": "The reporting practice is located in Stockport, Greater Manchester, United Kingdom."
+    },
+    {
+      "field_id": "concomitant_drugs",
+      "status": "extracted",
+      "value": [],
+      "confidence": "high",
+      "provenance": "The report explicitly states that the patient takes no regular medication and denies over-the-counter aspirin use. No other concomitant medicines are reported."
+    }
+  ]
+}

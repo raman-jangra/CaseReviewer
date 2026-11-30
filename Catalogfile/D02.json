@@ -1,0 +1,127 @@
+{
+  "catalog_version": "1.0",
+  "case_data": [
+    {
+      "field_id": "patient_initials",
+      "status": "extracted",
+      "value": "JTO",
+      "confidence": "high",
+      "provenance": "The patient is identified as Mr J.T.O."
+    },
+    {
+      "field_id": "patient_age_years",
+      "status": "extracted",
+      "value": 67,
+      "confidence": "high",
+      "provenance": "The discharge summary explicitly states that the patient is 67 years old."
+    },
+    {
+      "field_id": "patient_sex",
+      "status": "extracted",
+      "value": "male",
+      "confidence": "high",
+      "provenance": "The discharge summary identifies the patient as male."
+    },
+    {
+      "field_id": "suspect_drug_name",
+      "status": "extracted",
+      "value": "atorvastatin",
+      "confidence": "high",
+      "provenance": "The assessment explicitly attributes the acute drug-induced liver injury to atorvastatin."
+    },
+    {
+      "field_id": "suspect_drug_dose_value",
+      "status": "extracted",
+      "value": 40,
+      "confidence": "high",
+      "provenance": "The patient was taking atorvastatin 40 mg orally once daily at night when the reaction occurred."
+    },
+    {
+      "field_id": "suspect_drug_dose_unit",
+      "status": "extracted",
+      "value": "mg",
+      "confidence": "high",
+      "provenance": "The prescribed atorvastatin dose is explicitly stated as 40 mg."
+    },
+    {
+      "field_id": "suspect_drug_route",
+      "status": "extracted",
+      "value": "oral",
+      "confidence": "high",
+      "provenance": "The report explicitly states that atorvastatin was taken orally."
+    },
+    {
+      "field_id": "suspect_drug_start_date",
+      "status": "extracted",
+      "value": "2025-11-20",
+      "confidence": "high",
+      "provenance": "Atorvastatin was started by the general practitioner on 20 November 2025."
+    },
+    {
+      "field_id": "event_terms",
+      "status": "extracted",
+      "value": [
+        "drug-induced liver injury",
+        "jaundice",
+        "fatigue",
+        "dark urine"
+      ],
+      "confidence": "high",
+      "provenance": "The assessment identifies acute drug-induced liver injury with a hepatocellular pattern. The presenting complaints include fatigue, dark urine and yellowing of the eyes."
+    },
+    {
+      "field_id": "event_onset_date",
+      "status": "extracted",
+      "value": "2026-01-04",
+      "confidence": "medium",
+      "provenance": "The assessment states that symptom onset was approximately 4 January 2026."
+    },
+    {
+      "field_id": "event_outcome",
+      "status": "extracted",
+      "value": "recovering",
+      "confidence": "high",
+      "provenance": "The patient was improving at discharge but had not yet fully recovered. Liver enzymes and bilirubin had decreased."
+    },
+    {
+      "field_id": "seriousness_criteria",
+      "status": "extracted",
+      "value": [
+        "hospitalization"
+      ],
+      "confidence": "high",
+      "provenance": "The patient was admitted to hospital from 18 January 2026 to 29 January 2026 for management of acute drug-induced liver injury."
+    },
+    {
+      "field_id": "reporter_type",
+      "status": "extracted",
+      "value": "physician",
+      "confidence": "high",
+      "provenance": "The discharge summary was prepared by Dr A. Mensah, Consultant Hepatologist."
+    },
+    {
+      "field_id": "report_date",
+      "status": "extracted",
+      "value": "2026-02-02",
+      "confidence": "high",
+      "provenance": "The discharge summary explicitly states that the report was prepared on 2 February 2026."
+    },
+    {
+      "field_id": "country",
+      "status": "extracted",
+      "value": "IE",
+      "confidence": "high",
+      "provenance": "The discharge summary explicitly identifies Ireland as the country."
+    },
+    {
+      "field_id": "concomitant_drugs",
+      "status": "extracted",
+      "value": [
+        "metformin",
+        "amlodipine"
+      ],
+      "confidence": "high",
+      "provenance": "The patient was taking metformin 1000 mg orally twice daily and amlodipine 5 mg orally once daily. Both medications were continued during admission."
+    }
+  ]
+}
