@@ -23,5 +23,3 @@ ng serve
 * **REST API & Persistence (`ReviewController.java`):** Implemented endpoints under `/api/cases` (`GET /api/cases`, `GET /api/cases/{docId}`, and `POST /api/cases/{docId}`) reading from `Doc/` and `extraction json/`. Switched serialization from `JsonNode` to standard Java `Object`/`Map` structures so JSON fields serialize cleanly without exposing `JsonNode` getter properties.
 * **Reviewer UI (`case-reviewer`):** Built an Angular standalone UI using `provideHttpClient()` and `HttpClient` to list documents, display the source document and extracted fields side by side, highlight quote spans (`start`..`end`), edit values, and save updates via `POST`.
 
-## Checker Output on the Four Labeled Documents
-Paste the exact output of `tools/check.py` here once run:
